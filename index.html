@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f5f7fb" />
+  <title>Yuva — Apartman Yönetimi</title>
+
+
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#dashboard" aria-label="Yuva ana sayfa">
+        <span class="brand-mark">y</span><span class="brand-name">yuva<span class="brand-dot">.</span></span>
+      </a>
+      <div class="building-picker"><span class="building-icon">⌂</span><span><small>YÖNETİM</small><strong>Örnek Apartman</strong></span><span class="chevron">⌄</span></div>
+      <div class="nav-label">MENÜ</div>
+      <nav class="main-nav" aria-label="Ana menü">
+        <button class="nav-item active" data-page="dashboard"><span class="nav-icon">▦</span> Genel Bakış</button>
+        <button class="nav-item" data-page="apartments"><span class="nav-icon">⌂</span> Daireler <span class="nav-count">24</span></button>
+        <button class="nav-item" data-page="residents"><span class="nav-icon">♙</span> Sakinler</button>
+        <button class="nav-item" data-page="dues"><span class="nav-icon">₺</span> Aidat & Ödemeler</button>
+        <button class="nav-item" data-page="expenses"><span class="nav-icon">↗</span> Gelir & Gider</button>
+        <button class="nav-item" data-page="announcements"><span class="nav-icon">▤</span> Duyurular</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="help-card"><div class="help-icon">✳</div><strong>Yardıma mı ihtiyacınız var?</strong><p>Yönetim panelini kullanma rehberine göz atın.</p><button id="helpBtn">Rehberi görüntüle <span>↗</span></button></div>
+        <button class="profile"><span class="avatar avatar-admin">YÖ</span><span class="profile-text"><strong>Yönetici Örneği</strong><small>Yönetici</small></span><span class="chevron">···</span></button>
+      </div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar"><button class="mobile-menu" id="menuBtn" aria-label="Menüyü aç">☰</button><div class="breadcrumb">Örnek Apartman <span>/</span> <strong id="crumbCurrent">Genel Bakış</strong></div><div class="top-actions"><button class="icon-button" id="searchToggle" aria-label="Ara">⌕</button><button class="icon-button notification" aria-label="Bildirimler">♧<i></i></button><span class="top-divider"></span><span class="today" id="today"></span></div></header>
+      <div class="content" id="content"></div>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <div class="modal-backdrop" id="modalBackdrop"><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="modalClose" aria-label="Kapat">×</button><div id="modalBody"></div></section></div>
+  <script src="app.js"></script>
+</body>
+</html>
